@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-05T04:05:49.576478Z",
+  "generated": "2026-12-05T14:01:37.726718Z",
   "period": {
     "start": "2025-12-05",
     "end": "2026-12-05"
   },
-  "total": 7336,
+  "total": 7335,
   "hits_by_day": [
     {
       "date": "2026-04-06",
-      "count": 43
+      "count": 42
     },
     {
       "date": "2026-04-07",
@@ -982,14 +982,14 @@
   "by_lang": {
     "ca": 5593,
     "es": 1030,
-    "en": 713
+    "en": 712
   },
   "by_section": {
     "inici": 3539,
     "oferta": 1837,
     "reserves": 1442,
     "contacte": 227,
-    "sobre-nosaltres": 237,
+    "sobre-nosaltres": 236,
     "cookies": 15,
     "inici-es": 10,
     "legals": 11,
@@ -3176,9 +3176,6 @@
     },
     "/machiroku-web/ca/cookies": {
       "2026-04-12": 1
-    },
-    "/machiroku-web/en/sobre-nosaltres": {
-      "2026-04-06": 1
     }
   },
   "sections_daily": {
@@ -4182,7 +4179,7 @@
       "2026-09-06": 1,
       "2026-10-21": 1,
       "2026-11-03": 1,
-      "2026-04-06": 5,
+      "2026-04-06": 4,
       "2026-04-08": 1,
       "2026-04-10": 1,
       "2026-04-13": 1,
@@ -4267,12 +4264,12 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 4142
+      "count": 4155
     },
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3008
+      "count": 3022
     },
     {
       "name": "Firefox",
@@ -4294,17 +4291,17 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 3909
+      "count": 3922
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 1743
+      "count": 1754
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 903
+      "count": 906
     },
     {
       "name": "macOS",
@@ -4326,12 +4323,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 5608
+      "count": 5632
     },
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1371
+      "count": 1374
     },
     {
       "name": "desktophd",
@@ -4348,7 +4345,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 6448
+      "count": 6475
     },
     {
       "name": "United States",

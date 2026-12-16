@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T06:54:24.842003Z",
+  "generated": "2026-12-16T17:48:23.615246Z",
   "period": {
     "start": "2025-12-16",
     "end": "2026-12-16"
   },
-  "total": 7671,
+  "total": 7672,
   "hits_by_day": [
     {
       "date": "2026-04-06",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-04-07",
@@ -1026,14 +1026,14 @@
   "by_lang": {
     "ca": 5866,
     "es": 1081,
-    "en": 724
+    "en": 725
   },
   "by_section": {
     "inici": 3683,
     "oferta": 1925,
     "reserves": 1524,
     "contacte": 234,
-    "sobre-nosaltres": 251,
+    "sobre-nosaltres": 252,
     "cookies": 15,
     "inici-es": 10,
     "legals": 11,
@@ -3303,6 +3303,9 @@
     },
     "/machiroku-web/ca/cookies": {
       "2026-04-12": 1
+    },
+    "/machiroku-web/en/sobre-nosaltres": {
+      "2026-04-06": 1
     }
   },
   "sections_daily": {
@@ -4352,7 +4355,7 @@
       "2026-09-06": 1,
       "2026-10-21": 1,
       "2026-11-03": 1,
-      "2026-04-06": 4,
+      "2026-04-06": 5,
       "2026-04-08": 1,
       "2026-04-10": 1,
       "2026-04-13": 1,
@@ -4437,17 +4440,17 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 4333
+      "count": 4350
     },
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3153
+      "count": 3169
     },
     {
       "name": "Firefox",
       "id": "Firefox",
-      "count": 160
+      "count": 161
     },
     {
       "name": "Desconegut",
@@ -4464,22 +4467,22 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 4097
+      "count": 4114
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 1834
+      "count": 1841
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 946
+      "count": 953
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 631
+      "count": 634
     },
     {
       "name": "Linux",
@@ -4496,12 +4499,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 5885
+      "count": 5909
     },
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1423
+      "count": 1433
     },
     {
       "name": "desktophd",
@@ -4518,7 +4521,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 6764
+      "count": 6797
     },
     {
       "name": "United States",

@@ -28,6 +28,8 @@ jobs:
             echo "DEBUG ${outfile}: $(wc -c < ${outfile}) bytes"
           }
           fetch_to_file "${BASE}/stats/hits?start=${START}&end=${END}&limit=100" /tmp/hits.json 60
+          # /stats/total NO accepta limit: es la font del total i de la serie diaria
+          fetch_to_file "${BASE}/stats/total?start=${START}&end=${END}" /tmp/total.json 60
           if [ "$(wc -c < /tmp/hits.json)" -lt 100 ]; then
             fetch_to_file "${BASE}/stats/hits?start=${START}&end=${END}&limit=50" /tmp/hits.json 60
           fi

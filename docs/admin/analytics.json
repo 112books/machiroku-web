@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T04:49:59.157860Z",
+  "generated": "2026-12-26T11:28:15.615674Z",
   "period": {
     "start": "2025-12-26",
     "end": "2026-12-26"
@@ -1070,14 +1070,14 @@
   "by_lang": {
     "ca": 6129,
     "es": 1126,
-    "en": 744
+    "en": 743
   },
   "by_section": {
     "inici": 3818,
     "oferta": 2016,
     "reserves": 1606,
     "contacte": 241,
-    "sobre-nosaltres": 263,
+    "sobre-nosaltres": 262,
     "cookies": 16,
     "inici-es": 10,
     "legals": 11,
@@ -3428,9 +3428,6 @@
     },
     "/machiroku-web/ca/cookies": {
       "2026-04-12": 1
-    },
-    "/machiroku-web/en/sobre-nosaltres": {
-      "2026-04-06": 1
     }
   },
   "sections_daily": {
@@ -4524,7 +4521,7 @@
       "2026-09-06": 1,
       "2026-10-21": 1,
       "2026-11-03": 1,
-      "2026-04-06": 5,
+      "2026-04-06": 4,
       "2026-04-08": 1,
       "2026-04-10": 1,
       "2026-04-13": 1,
@@ -4615,7 +4612,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3312
+      "count": 3315
     },
     {
       "name": "Firefox",
@@ -4642,12 +4639,12 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 1921
+      "count": 1922
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1004
+      "count": 1006
     },
     {
       "name": "macOS",
@@ -4669,12 +4666,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 6131
+      "count": 6132
     },
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1492
+      "count": 1494
     },
     {
       "name": "desktophd",
@@ -4691,12 +4688,12 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 7050
+      "count": 7052
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 292
+      "count": 293
     },
     {
       "name": "United Kingdom",

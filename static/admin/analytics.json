@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T11:28:15.615674Z",
+  "generated": "2026-12-26T17:24:17.764863Z",
   "period": {
     "start": "2025-12-26",
     "end": "2026-12-26"
@@ -1070,14 +1070,14 @@
   "by_lang": {
     "ca": 6129,
     "es": 1126,
-    "en": 743
+    "en": 744
   },
   "by_section": {
     "inici": 3818,
     "oferta": 2016,
     "reserves": 1606,
     "contacte": 241,
-    "sobre-nosaltres": 262,
+    "sobre-nosaltres": 263,
     "cookies": 16,
     "inici-es": 10,
     "legals": 11,
@@ -3428,6 +3428,9 @@
     },
     "/machiroku-web/ca/cookies": {
       "2026-04-12": 1
+    },
+    "/machiroku-web/en/sobre-nosaltres": {
+      "2026-04-06": 1
     }
   },
   "sections_daily": {
@@ -4521,7 +4524,7 @@
       "2026-09-06": 1,
       "2026-10-21": 1,
       "2026-11-03": 1,
-      "2026-04-06": 4,
+      "2026-04-06": 5,
       "2026-04-08": 1,
       "2026-04-10": 1,
       "2026-04-13": 1,
@@ -4607,12 +4610,12 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 4496
+      "count": 4498
     },
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3315
+      "count": 3325
     },
     {
       "name": "Firefox",
@@ -4634,17 +4637,17 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 4258
+      "count": 4260
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 1922
+      "count": 1928
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1006
+      "count": 1010
     },
     {
       "name": "macOS",
@@ -4666,12 +4669,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 6132
+      "count": 6140
     },
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 1494
+      "count": 1498
     },
     {
       "name": "desktophd",
@@ -4688,12 +4691,12 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 7052
+      "count": 7060
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 293
+      "count": 294
     },
     {
       "name": "United Kingdom",

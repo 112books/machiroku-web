@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T07:53:29.356316Z",
+  "generated": "2027-01-01T16:24:42.833605Z",
   "period": {
     "start": "2026-01-01",
     "end": "2027-01-01"
@@ -1092,17 +1092,17 @@
     }
   ],
   "by_lang": {
-    "ca": 6365,
+    "ca": 6364,
     "es": 1154,
-    "en": 777
+    "en": 776
   },
   "by_section": {
     "inici": 3937,
     "oferta": 2087,
     "reserves": 1681,
     "contacte": 253,
-    "sobre-nosaltres": 274,
-    "cookies": 16,
+    "sobre-nosaltres": 273,
+    "cookies": 15,
     "inici-es": 10,
     "privacitat": 15,
     "legals": 12,
@@ -3507,12 +3507,6 @@
     },
     "/machiroku-web/ca/privacitat": {
       "2026-04-12": 1
-    },
-    "/machiroku-web/ca/cookies": {
-      "2026-04-12": 1
-    },
-    "/machiroku-web/en/sobre-nosaltres": {
-      "2026-04-06": 1
     }
   },
   "sections_daily": {
@@ -4631,7 +4625,7 @@
       "2026-09-06": 1,
       "2026-10-21": 1,
       "2026-11-03": 1,
-      "2026-04-06": 5,
+      "2026-04-06": 4,
       "2026-04-08": 1,
       "2026-04-10": 1,
       "2026-04-13": 1,
@@ -4649,8 +4643,7 @@
       "2026-12-03": 1,
       "2026-12-25": 1,
       "2026-11-07": 1,
-      "2026-11-18": 1,
-      "2026-04-12": 1
+      "2026-11-18": 1
     },
     "inici-es": {
       "2026-07-23": 1,
@@ -4721,12 +4714,12 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 4603
+      "count": 4610
     },
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3493
+      "count": 3496
     },
     {
       "name": "Firefox",
@@ -4748,12 +4741,12 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 4358
+      "count": 4365
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 2041
+      "count": 2044
     },
     {
       "name": "Windows",
@@ -4780,7 +4773,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 6341
+      "count": 6351
     },
     {
       "name": "desktop",
@@ -4802,7 +4795,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 7290
+      "count": 7299
     },
     {
       "name": "United States",
@@ -4832,7 +4825,7 @@
     {
       "name": "Italy",
       "id": "IT",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Japan",
